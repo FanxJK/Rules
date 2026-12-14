@@ -97,7 +97,6 @@ bilivideo.com
 bilivideo.cn
 hdslb.com
 im9.com
-smtcdns.net
 
 # ByteDance
 amemv.com
