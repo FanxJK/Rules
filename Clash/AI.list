@@ -28,6 +28,8 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,clau.de
+DOMAIN,bridge.claudeusercontent.com
+DOMAIN,claude.site
 
 # >> Google
 # Gemini
@@ -63,6 +65,8 @@ DOMAIN,aida.googleapis.com
 DOMAIN,antigravity.google
 DOMAIN,antigravity-unleash.goog
 DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,aicode.googleapis.com
 
 # >> POE
 DOMAIN-SUFFIX,poe.com
@@ -115,5 +119,10 @@ DOMAIN-SUFFIX,cursor.sh
 
 # >> Windsurf
 DOMAIN,server.codeium.com
-DOMAIN,inference.codeium.com
 DOMAIN,server.self-serve.windsurf.com
+
+# >> Zed
+DOMAIN,cloud.zed.dev
+
+# >> OpenCode
+DOMAIN-SUFFIX,opencode.ai

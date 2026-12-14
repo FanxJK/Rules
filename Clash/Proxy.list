@@ -29,9 +29,6 @@ DOMAIN,paymentrelayservice.apple.com
 DOMAIN,cable.ua5v.com
 DOMAIN,cable.auth.com
 
-# LimeTorrents
-DOMAIN,www.limetorrents.lol
-
 # Pikpak
 DOMAIN-SUFFIX,mypikpak.net
 DOMAIN-SUFFIX,pikpak.me
